@@ -1,16 +1,30 @@
-# React + Vite
+# React Todo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About Project
+This is a simple Todo List App built using React.js. It allows users to add and delete tasks. Tasks are saved in Local Storage, so they remain available even after refreshing the page.
 
-Currently, two official plugins are available:
+## Live Demo
+[Click Here to View Live Demo](https://panditnitishkumar88-commits.github.io/React-todo-List/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Add New Tasks
+- Delete Tasks
+- Add Tasks Using Enter Key
+- Save Tasks in Local Storage
+- Tasks Remain Saved After Page Refresh
 
-## React Compiler
+## Technologies Used
+- React.js
+- JavaScript
+- HTML
+- CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Concepts Used
+- useState Hook
+- Functional Components
+- Event Handling
+- Array Methods (map, filter)
+- Local Storage
+- JSON.stringify()
+- JSON.parse()
+-
